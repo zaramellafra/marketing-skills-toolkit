@@ -14,15 +14,16 @@ Each skill is a structured framework that guides an AI agent through a specific 
 ## 📁 Structure
 
 ```
-marketing-skills/
+marketing-skills-toolkit/
 ├── README.md
 ├── CONTRIBUTING.md
-├── skills/
-│   ├── positioning/
-│   ├── segmentation/
-│   └── targeting/
-└── chatgpt/
-    └── growth-marketing-system-prompt.md
+├── brand_context/          (skill-context: brand and project reference)
+├── platform_knowledge/     (skill-platform-knowledge: platform rules and limits)
+└── skills/
+    ├── social_copywriter/  (SKILL.md, references/, assets/, evals/)
+    ├── positioning/        (planned)
+    ├── segmentation/       (planned)
+    └── targeting/          (planned)
 ```
 
 ---
@@ -33,7 +34,7 @@ marketing-skills/
 | -------------- | --------------------------------------------------------- |
 | **Claude**     | Place skill folders in your project's `skills/` directory |
 | **Gemini CLI** | Copy skill folders into `~/.gemini/skills/`               |
-| **ChatGPT**    | Use the system prompt in the `chatgpt/` folder            |
+| **ChatGPT**    | Not available yet (a system prompt is planned)            |
 
 ---
 
@@ -41,6 +42,7 @@ marketing-skills/
 
 | Skill          | Description                                            | Status         |
 | -------------- | ------------------------------------------------------ | -------------- |
+| `social_copywriter` | Write platform-ready posts, threads, carousels and captions in your brand voice (needs `brand_context` and `platform_knowledge`) | ✅ Available |
 | `positioning`  | Define a clear market position using proven frameworks | 🚧 Coming soon |
 | `segmentation` | Identify and structure audience segments               | 🚧 Coming soon |
 | `targeting`    | Evaluate and select the right segments to pursue       | 🚧 Coming soon |

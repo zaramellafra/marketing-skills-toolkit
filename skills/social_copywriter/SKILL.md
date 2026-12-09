@@ -75,7 +75,7 @@ Never invent brand information or platform rules from memory.
 
 ## Step 1 — Brief the user
 
-Before writing, always ask these four questions in a single message.
+Before writing, always ask these five questions in a single message.
 Keep it conversational — don't make it feel like a form.
 
 **Ask:**
@@ -127,8 +127,10 @@ the chosen platform:
 
 ### Format-specific instructions
 
-Refer to `references/formats.md` for detailed writing instructions per format.
-Always read the relevant format section before writing.
+Refer to `references/format.md` for detailed writing instructions per format.
+Always read the relevant format section before writing. Use `references/examples.md`
+as a quality reference, and start from the matching template in `assets/`
+(`thread-template.md`, `carousel-template.md`, `content-brief-template.md`).
 
 ---
 
@@ -163,7 +165,7 @@ Subtitle: [optional text]
 Headline: [text]
 Body: [text]
 
-[...continua per ogni slide...]
+[...one block per slide...]
 
 **Last slide (CTA):**
 Headline: [text]

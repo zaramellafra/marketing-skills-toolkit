@@ -25,7 +25,7 @@ It works in two modes:
 
 ## How other skills use this file
 
-When a child skill (e.g. skill-social-content-text) instructs Claude to load this file:
+When a child skill (e.g. skill-social-copywriter) instructs Claude to load this file:
 
 1. Claude reads the active brand context below
 2. Applies TOV, audience, and brand rules to every output

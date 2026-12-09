@@ -15,8 +15,12 @@ This skill is a **foundational reference**. It is not used alone — it is loade
 skills (social content, strategy, ads, community management) to provide accurate
 platform-specific constraints and best practices.
 
-> ⚠️ Data is static as of April 2025. If the user reports something has changed,
-> perform a web search to verify before proceeding.
+> ⚠️ Data is static as of April 2025 and platform rules change often. Treat the
+> numbers below (character limits, optimal lengths, algorithm weights, best posting
+> times) as a starting point, not as current fact. If web search is available, verify
+> the limits and format rules for the platform in use before relying on them, and
+> mention to the user when a figure could not be verified. If the user reports that
+> something has changed, verify it before proceeding.
 
 ---
 
